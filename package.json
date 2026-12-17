@@ -17,8 +17,8 @@
     "component:new": "hygen component with-prompt"
   },
   "peerDependencies": {
-    "react": "^16.0.0",
-    "react-dom": "^16.0.0"
+    "react": "^16.0.0 || ^17.0.0 || ^18.0.0",
+    "react-dom": "^16.0.0 || ^17.0.0 || ^18.0.0"
   },
   "main": "index.js",
   "module": "index.esm.js",
