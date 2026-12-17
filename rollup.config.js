@@ -29,6 +29,7 @@ export default {
     typescript({
       typescript: ts,
       tsconfig: 'tsconfig.json',
+      include: ['**/*.ts', '**/*.tsx'],
       tsconfigDefaults: {
         exclude: [
           '**/*.spec.ts',
